@@ -3,9 +3,7 @@ name = "task-manager-api"
 version = "0.1.0"
 description = "Task Manager API"
 readme = "README.md"
-authors = [
-    { name = "Patricia Souza", email = "patricia.sz.br@gmail.com" }
-]
+authors = [{ name = "Patricia Souza", email = "patricia.sz.br@gmail.com" }]
 requires-python = ">=3.14"
 dependencies = [
     "alembic>=1.20.1",
@@ -29,3 +27,10 @@ dev = [
     "pytest>=9.2.0",
     "ruff>=0.17.8",
 ]
+
+#ruffconfig
+[tool.ruff]
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
